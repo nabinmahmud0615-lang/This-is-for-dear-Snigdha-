@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#170b20"><title>A Little Something for Snigdha</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff2f7;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:radial-gradient(ellipse at 50% 5%,#54203f,#24122f 45%,#100b1d);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 18%,#fff 55%,transparent),radial-gradient(2px 2px at 78% 24%,#ffd6e7 55%,transparent),radial-gradient(2px 2px at 40% 68%,#fff 55%,transparent),radial-gradient(1px 1px at 90% 78%,#fff 55%,transparent);background-size:230px 210px;opacity:.7}
+main{width:min(92%,680px);margin:auto;padding:35px 0 55px;text-align:center;position:relative}.moon{font-size:44px;filter:drop-shadow(0 0 16px #ffe3a4)}.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#ffc3d9;font-size:11px;margin-top:12px}
+h1{font-family:Georgia,serif;font-size:clamp(42px,10vw,68px);line-height:1.05;margin:12px 0;color:#ffe8f1;text-shadow:0 0 25px #ff78aa66}h1 span{color:#ff91b9}
+.sub{font-size:16px;line-height:1.9;color:#f6dce8;max-width:510px;margin:16px auto 0}.rose{font-size:38px;margin:24px 0 4px;filter:drop-shadow(0 0 12px #ff4f83)}
+.card{margin:28px auto 0;padding:25px 22px;border:1px solid #ffb3d044;border-radius:25px;background:linear-gradient(145deg,#ffffff12,#ff8fbd0b);box-shadow:0 18px 55px #0005;backdrop-filter:blur(9px)}
+.card h2{font-family:Georgia,serif;font-size:25px;color:#ffd7e6;margin:0 0 10px}.card p{line-height:1.9;color:#f8e6ee;margin:0}
+.gift-area{margin:30px auto 0}.gift-title{font-size:19px;color:#ffe2ed;margin-bottom:6px}.gift-hint{font-size:13px;color:#d9b7c9;margin-bottom:15px}
+button.gift{border:0;background:none;color:inherit;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;gap:9px;padding:10px;transition:transform .25s}button.gift:hover{transform:translateY(-5px) scale(1.03)}
+.gift-icon{font-size:76px;filter:drop-shadow(0 10px 18px #ff4f8366);animation:bob 2.4s ease-in-out infinite}.gift-label{font-size:14px;color:#ffd4e4;border:1px solid #ff9cbd66;border-radius:30px;padding:8px 17px;background:#ffffff0b}
+@keyframes bob{50%{transform:translateY(-7px) rotate(2deg)}}
+.reveal{display:none;margin:20px auto 0;padding:22px 18px;border-radius:22px;border:1px solid #ff9cbd77;background:linear-gradient(135deg,#6e2448aa,#2d1738dd);max-width:440px;animation:pop .5s ease}.reveal.show{display:block}
+@keyframes pop{from{opacity:0;transform:scale(.9) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.tiny{font-size:12px;letter-spacing:2px;color:#ffc6dc}.nickname{font-family:Georgia,serif;font-size:clamp(36px,9vw,52px);color:#ffb0cd;margin:10px 0;text-shadow:0 0 18px #ff78aa77}.reveal p{line-height:1.8;margin:0;color:#ffedf4}
+.footer{margin-top:35px;color:#cdaabd;font-size:13px}.footer strong{display:block;color:#ffd2e2;font-family:Georgia,serif;font-size:20px;margin-top:5px}
+@media(max-width:420px){main{padding-top:25px}.card{padding:21px 17px}.sub{font-size:15px}}
+</style></head><body><main>
+<div class="moon">🌙</div><div class="eyebrow">A little note, just for you</div>
+<h1>Nice to meet you,<br><span>Snigdha</span></h1><div class="rose">🌹</div>
+<p class="sub">কিছু পরিচয় খুব সাধারণভাবে শুরু হয়, অথচ সেই ছোট্ট পরিচয়ের মধ্যেও সুন্দর কিছু মুহূর্ত লুকিয়ে থাকে। তোমার জন্য রইল ছোট্ট এই উপহার।</p>
+<section class="card"><h2>একটু হাসির জন্য 🌸</h2><p>তোমার দিনটা সুন্দর কাটুক। মন ভালো থাকুক, আর ছোট ছোট আনন্দগুলো তোমার চারপাশে ছড়িয়ে থাকুক।</p></section>
+<section class="gift-area"><div class="gift-title">তোমার জন্য একটা ছোট্ট গিফট 🎁</div><div class="gift-hint">বক্সটায় আলতো করে চাপ দাও</div>
+<button class="gift" id="giftButton" type="button" aria-expanded="false" aria-controls="giftReveal"><span class="gift-icon">🎁</span><span class="gift-label">Open your little gift</span></button>
+<div class="reveal" id="giftReveal" role="status" aria-live="polite"><div class="tiny">A SPECIAL LITTLE NICKNAME</div><div class="nickname">Nervs 💗</div><p>এই নামটা তোমার জন্য আলাদা করে রাখা—একটা ছোট্ট মজার উপহার, শুধু তোমার জন্য। 😊</p></div></section>
+<div class="footer">একটু ভালো লাগা আর শুভকামনা নিয়ে,<strong>From Nabin ✨</strong></div></main>
+<script>const b=document.getElementById('giftButton'),r=document.getElementById('giftReveal');b.addEventListener('click',()=>{const o=r.classList.toggle('show');b.setAttribute('aria-expanded',String(o));b.querySelector('.gift-label').textContent=o?'Your little gift is open 💗':'Open your little gift'});</script>
+</body></html>
